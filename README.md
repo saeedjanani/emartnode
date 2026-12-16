@@ -6,6 +6,8 @@ Node.js/Express e-commerce backend API with MongoDB.
 
 ### Structure
 
+## Structure Added by me
+
 ```
 emartnode/
 ├── config/           # Database configuration
